@@ -4,7 +4,7 @@ A **geoaddress** is composed by two elements:
 
 \<thoroughfare type> \<thoroughfare name> \<building number> \[\<complement>] \[\<neighborhood>] \<postal code> \<city> \<state>
 
-- **Geographic location:** the location of an object in space, which is delimited by a reference system. The most common way to represent the geographic location of an address is by using its GPS geographic coordinates (WGS84): 
+- **[Geographic location](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-9671.2006.01009.x):** the location of an object in space, which is delimited by a reference system. The most common way to represent the geographic location of an address is by using its GPS geographic coordinates (WGS84): 
 
 \<x coordinate> \<y coordinate>
 
